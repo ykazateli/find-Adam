@@ -1,0 +1,2 @@
+// published-content-manifest:{}
+(function(){var loadHandler=window['sl_{53005769-3A04-432A-98CF-00150206F82F}'];loadHandler&&loadHandler(5, '<div id="spr0_875488"><div id="spr1_875488" class="kern slide"><img id="img0_875488" src="data/img8.png" width="1280px" height="720px" alt="" style="left:0px;top:0px;"/></div><div id="spr2_875488" class="kern slide"></div></div>', '{"s":[]}');})();
